@@ -333,6 +333,10 @@ a {
   }
 
 /* セクション*ヒーロー --------------------------------- */
+.kv-pc {
+  display: none;
+  }
+
 .container__hero {
   display: flex;
   align-items: center;
@@ -407,18 +411,18 @@ a {
   }
 
 #hero h3 {
-  font-size: var(--fs-menu);
+  font-size: 2.6rem;
   font-weight: 800;
   border-bottom: 3px solid var(--color-purple);
   display: inline-block;
-  line-height: 2rem;
+  line-height: 2.6rem;
   margin-bottom: 10px;
   }
 
 .nav--hero ul li {
   font-weight: 600;
-  font-size: var(--fs-body);
-  line-height: 1.6rem;
+  font-size: var(--fs-nav-list);
+  line-height: 2.4rem;
   }
 
  .nav--hero a {
@@ -446,7 +450,15 @@ a {
   } 
 
 /* デスクトップ向けスタイル */
-@media screen and (min-width: 1024px) {
+@media screen and (min-width: 768px) {
+  .kv-pc {
+    display: block;
+    }
+
+  .kv-sp {
+    display: none;
+    }
+
   #hero h3 {
     font-size: 3rem;
     line-height: 3rem;
@@ -478,7 +490,7 @@ h1 {
 
 h1 img {
   width: 100%;
-  max-width: 1920px;
+  max-width: 1000px;
   height: auto;
   }
 
