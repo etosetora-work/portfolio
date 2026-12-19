@@ -816,6 +816,7 @@ h1 img {
 
 .flex_item--about dt {
   font-size: var(--fs-item);
+  margin-left: 20px;
   }
   
 /* セクション*プライス -------------------------------- */
