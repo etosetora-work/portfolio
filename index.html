@@ -59,6 +59,7 @@
 
 <main>
 
+
 <!-- セクション*ヒーロー -->
 <section id="hero">
     <div class="container">
@@ -94,6 +95,7 @@
     </div>
 </section>
 
+
 <!-- セクション*ウェブデザイン -->
 <section id="web_design" class="fadein contents">
 <div class="wrapper">
@@ -104,152 +106,101 @@
     <div class="section__body">
         <div class="container">
             <div class="container__web_design">
-                
-                <div class="web_design__contents">
-
-                    <div class="web_design__nav">
-                        <button class="nav prev" aria-label="前の作品へ">◀</button>
-                        <div class="web_design__title">架空VTuber:深凪レム</div>
-                        <button class="nav next" aria-label="次の作品へ">▶</button>
+                <div class="web_design__row">
+                    <div class="web_design__contents_list">
+                        <button class="web_design-thumbnail" type="button" data-target="detail-minagirem"><img src="images/thumbnail-minagirem.webp" alt="深凪レム｜サイトサムネイル"></button>
+                        <span class="web_design-thumbnail--hover">AREA01/<br>MINAGIREM</span>
                     </div>
 
-                     <div class="web_design__item  is-active" data-content="1" data-title="架空VTuber｜LPサイト">
-                    <div class="web_design__body">
-                    <div class="fukidashi">
-                        <p class="click_here">Click!</p>
-                    </div>
-                    <div class="flex_item flex_item--web_design">
-                    <a href="minagirem/index.html" target="_blank"><img src="images/thumbnail-minagirem.png" alt="COSMIC TALES｜モバイルビュー"></a>
+                    <div class="web_design__contents_list detail-row-3">
+                        <button class="web_design-thumbnail" type="button" data-target="detail-cosmic"><img src="images/thumbnail-cosmic.webp" alt="COSMIC TALES｜サイトサムネイル"></button>
+                        <span class="web_design-thumbnail--hover">AREA02/<br>COSMIC</span>
                     </div>
 
-                        <div class="flex_item flex_item--web_design explanation">
-                        <div class="site-title"><span class="site-subtitle">AREA 01 /</span>MINAGI REM</div>
-                        <dl>
-                        <dt><a href="minagirem/index.html" target="_blank">架空VTuber:深凪レム</a></dt>
-                            <dd>－架空VTuberのホームページ</dd>
-                            <dd>－キャラクター設計を含めた世界観表現</dd>
-                        <dt>制作期間</dt>
-                            <dd>制作期間：約70時間</dd>
-                        <dt>使用スキル</dt>
-                            <dd>－キャラクター・世界観設計</dd>
-                            <dd>－オリジナルイラスト制作</dd>
-                            <dd>－レスポンシブ対応</dd>
-                            <dd>－CSS・JSアニメーション</dd>
-                        <dt>目的</dt>
-                            <dd>架空VTuberの世界観をLP上で表現し、<br>
-                            キャラクターへ興味を持ってもらうこと</dd>
-                        <dt>工夫点</dt>
-                            <dd>－キャラクター・イラスト・UIを統一し<br>
-                            　「深海研究所」の世界観で設計</dd>
-                            <dd class="cmt">※一部素材はフリー素材を使用しています</dd>
-                        </dl>
+                    <div id="detail-minagirem" class="web_design__contents is-hidden detail-row-2">
+                        <div class="web_design--titel">
+                            <a href="minagirem/index.html" target="_blank">架空VTuber｜深凪レム</a>
                         </div>
-                    </div>
-                    </div>
+                        
+                        <a href="minagirem/index.html" target="_blank"><img src="images/mockup-minagirem.webp" alt="深凪レム｜サイトモックアップ"></a>
 
-                    <div class="web_design__item" data-content="2" data-title="COSMIC TALES">
-                    <div class="web_design__body">
-                    <div class="fukidashi">
-                        <p class="click_here">Click!</p>
-                    </div>
-                    <div class="flex_item flex_item--web_design">
-                    <a href="cosmic/index.html" target="_blank"><img src="images/thumbnail-cosmic.png" alt="COSMIC TALES｜モバイルビュー"></a>
-                    </div>
-
-                        <div class="flex_item flex_item--web_design explanation">
-                        <div class="site-title"><span class="site-subtitle">AREA 02 /</span>COSMIC</div>
-                        <dl>
-                        <dt><a href="cosmic/index.html" target="_blank">COSMIC TALES - 星と宇宙を巡る物語</a></dt>
-                            <dd>－宇宙をテーマとした用語解説</dd>
-                            <dd>－自作天体擬人化イラストの掲載</dd>
-                        <dt>制作期間</dt>
-                            <dd>制作期間：約2ヶ月（2025年2月～4月）</dd>
-                            <dd>アルバイトと並行して自主制作</dd>
-                        <dt>使用スキル</dt>
-                            <dd>－情報構造設計</dd>
-                            <dd>－オリジナルイラスト制作</dd>
-                            <dd>－レスポンシブ対応</dd>
-                            <dd>－CSS・JSアニメーション</dd>
-                        <dt>目的</dt>
-                            <dd>興味喚起 / 世界観への没入</dd>
-                        <dt>工夫点</dt>
-                            <dd>－イラストとUIの世界観統一</dd>
-                            <dd>－各コンテンツの充実化</dd>
+                        <dl class="web_design__description">
+                        <div class="web_design__flex"><dt>制作概要</dt><dd>架空VTuberのホームページ</dd></div>
+                        <div class="web_design__flex"><dt>担当範囲</dt><dd>イラスト・デザイン・コーディング</dd></div>
+                        <div class="web_design__flex"><dt>制作期間</dt><dd>約70時間（2026/7‐8）</dd></div>
+                        <div class="web_design__flex"><dt>制作ポイント</dt><dd>キャラクター・イラスト・UIを統一し、"深海研究所"の世界観で設計</dd></div>
+                        <div class="web_design__cmt">※一部素材はフリー素材を使用しています</div>
                         </dl>
-                        </div>
-                    </div>
                     </div>
                 
-                    <div class="web_design__item" data-content="3" data-title="ふれあいサマーフェス">
-                    <div class="web_design__body">
-                    <div class="fukidashi">
-                        <p class="click_here">Click!</p>
-                    </div>
-                    <div class="flex_item flex_item--web_design">
-                    <a href="summerfes/index.html" target="_blank"><img src="images/thumbnail-summerfes.png" alt="ふれあいサマーフェス｜モバイルビュー"></a>
-                    </div>
-
-                    <div class="flex_item flex_item--web_design explanation">
-                    <div class="site-title"><span class="site-subtitle">AREA 03 /</span>SUMMER FES</div>
-                        <dl>
-                        <dt><a href="summerfes/index.html" target="_blank">ふれあいサマーフェス</a></dt>
-                            <dd>架空フェスイベントの特設サイト</dd>
-                        <dt>制作期間</dt>
-                            <dd>約25時間</dd>
-                            <dd>クライアント想定での自主制作</dd>
-                        <dt>使用スキル</dt>
-                            <dd>－情報構造設計</dd>
-                            <dd>－レスポンシブ対応</dd>
-                            <dd>－CSS・JSアニメーション</dd>
-                        <dt>目的</dt>
-                            <dd>地域参加促進 / 情報整理</dd>
-                        <dt>工夫点</dt>
-                            <dd>－地域活性化を意識した設計</dd>
-                            <dd>－マルチページ構成での情報整理</dd>
-                            <dd class="cmt">※写真・一部素材はフリー素材を使用しています</dd>
-                        </dl>
+                    <div id="detail-cosmic" class="web_design__contents is-hidden detail-row-4">
+                        <div class="web_design--titel">
+                        <a href="cosmic/index.html" target="_blank">COSMIC TALES<span> ‐ 星と宇宙を巡る物語</span></a>
                         </div>
-                    </div>
-                    </div>
-                
-                    <div class="web_design__item" data-content="4" data-title="ふれあい水族館">
-                    <div class="web_design__body">
-                    <div class="fukidashi">
-                        <p class="click_here">Click!</p>
-                    </div>
-                    <div class="flex_item flex_item--web_design">
-                    <a href="aquarium/index.html" target="_blank"><img src="images/thumbnail-aquarium.png" alt="ふれあい水族館｜モバイルビュー"></a>
-                    </div>
 
-                    <div class="flex_item flex_item--web_design explanation">
-                        <div class="site-title"><span class="site-subtitle">AREA 04 /</span>AQUARIUM</div>
-                        <dl>
-                        <dt><a href="aquarium/index.html" target="_blank">ふれあい水族館</a></dt>
-                            <dd>架空水族館のコーポレートサイト</dd>
-                        <dt>制作期間</dt>
-                            <dd>制作期間：約4ヶ月（2023年9月～2024年1月）</dd>
-                            <dd>職業訓練課題として隔週進行で制作</dd>
-                        <dt>使用スキル</dt>
-                            <dd>－情報構造設計</dd>
-                            <dd>－レスポンシブ対応</dd>
-                            <dd>－CSS・JSアニメーション</dd>
-                        <dt>目的</dt>
-                            <dd>来館促進 / ファミリー層への訴求</dd>
-                        <dt>工夫点</dt>
-                            <dd>－親しみやすさを重視したデザイン設計</dd>
-                            <dd>－課題制作後にレスポンシブへ対応</dd>
-                            <dd class="cmt">※写真・一部素材はフリー素材を使用しています</dd>
+                        <a href="cosmic/index.html" target="_blank"><img src="images/mockup-cosmic.webp" alt="COSMIC TALES｜サイトモックアップ"></a>
+
+                        <dl class="web_design__description">
+                        <div class="web_design__flex"><dt>制作概要</dt><dd>宇宙をテーマとした用語解説・自作天体擬人化イラストの掲載</dd></div>
+                        <div class="web_design__flex"><dt>担当範囲</dt><dd>イラスト・デザイン・コーディング</dd></div>
+                        <div class="web_design__flex"><dt>制作期間</dt><dd>約50時間（2025/2‐4）</dd></div>
+                        <div class="web_design__flex"><dt>制作ポイント</dt><dd>イラストとUIの世界観統一・体験を意識したコンテンツの充実化</dd></div>
+                        <div class="web_design__cmt">※一部画像はNASAの提供によるものです</div>
                         </dl>
-                        </div>
-                    </div>
                     </div>
                 </div>
 
-            </div>
+                <div class="web_design__row">
+                    <div class="web_design__contents_list">
+                        <button class="web_design-thumbnail" type="button" data-target="detail-summerfes"><img src="images/thumbnail-summerfes.webp" alt="ふれあいサマーフェス｜サイトサムネイル"></button>
+                        <span class="web_design-thumbnail--hover">AREA03/<br>SUMMERFES</span>
+                    </div>
+
+                    <div class="web_design__contents_list detail-row-3">
+                        <button class="web_design-thumbnail" type="button" data-target="detail-aquarium"><img src="images/thumbnail-aquarium.webp" alt="ふれあい水族館｜サイトサムネイル"></button>
+                        <span class="web_design-thumbnail--hover">AREA04/<br>AQUARIUM</span>                
+                    </div>
+
+                    <div id="detail-summerfes" class="web_design__contents is-hidden detail-row-2">
+                        <div class="web_design--titel">
+                            <a href="summerfes/index.html" target="_blank">ふれあいサマーフェス</a>
+                        </div>
+                        
+                        <a href="summerfes/index.html" target="_blank"><img src="images/mockup-summerfes.webp" alt="ふれあいサマーフェス｜サイトモックアップ"></a>
+
+                        <dl class="web_design__description">
+                        <div class="web_design__flex"><dt>制作概要</dt><dd>架空フェスイベントの特設サイト</dd></div>
+                        <div class="web_design__flex"><dt>担当範囲</dt><dd>イラスト・デザイン・コーディング</dd></div>
+                        <div class="web_design__flex"><dt>制作期間</dt><dd>約25時間（2025/5‐7）</dd></div>
+                        <div class="web_design__flex"><dt>制作ポイント</dt><dd>クライアントを想定した地域活性化を意識した設計・情報整理</dd></div>
+                        <div class="web_design__cmt">※写真・一部素材はフリー素材を使用しています</div>
+                        </dl>
+                    </div> 
+
+                    <div id="detail-aquarium" class="web_design__contents is-hidden detail-row-4">
+                        <div class="web_design--titel">
+                            <a href="aquarium/index.html" target="_blank">ふれあい水族館</a>
+                        </div>
+                        
+                        <a href="aquarium/index.html" target="_blank"><img src="images/mockup-aquarium.webp" alt="ふれあい水族館｜サイトモックアップ"></a>
+
+                        <dl class="web_design__description">
+                        <div class="web_design__flex"><dt>制作概要</dt><dd>架空水族館のコーポレートサイト</dd></div>
+                        <div class="web_design__flex"><dt>担当範囲</dt><dd>イラスト・デザイン・コーディング</dd></div>
+                        <div class="web_design__flex"><dt>制作期間</dt><dd>職業訓練課題として制作（2023/9‐2024/1）</dd></div>
+                        <div class="web_design__flex"><dt>制作ポイント</dt><dd>ファミリー層への訴求・親しみやすさを重視したデザイン設計</dd></div>
+                        <div class="web_design__cmt">※写真・一部素材はフリー素材を使用しています</div>
+                        </dl>
+                    </div> 
+                </div>
+
+        </div> 
+
         </div>
     </div>
 </div>
 </section>
+
 
 <!-- セクション*イラスト -->
 <section id="illustration" class="fadein contents">
@@ -306,6 +257,7 @@
 </div>
 </section>
 
+
 <!-- セクション*アバウト -->
 <section id="about" class="fadein contents">
 <div class="wrapper">
@@ -327,7 +279,7 @@
     <div class="container">
         <div class="container__about">
                 <div class="flex_item flex_item--about">
-                    <dl>
+                    <dl class="dl--common-list">
                         <dt>瀬虎えと - Eto Setora</dt>
                             <dd>マルチクリエイター / Webデザイン・イラスト制作を中心に活動</dd>
                         <dt>Creative Approach</dt>
@@ -335,13 +287,14 @@
                         <dt>Strengths</dt>
                             <dd>ECサイト運営補助経験 / コーディング・UI改善 / キャラクターイラスト制作</dd>
                         <dt>Skills</dt>
-                            <dd>HTML / CSS / JavaScript / Photoshop / Illustrator / CLIP STUDIO PAINT/ SAI</dd>
+                            <dd>HTML / CSS / JavaScript / CLIP STUDIO PAINT/ SAI / Photoshop / Illustrator</dd>
                     </dl>
                 </div>
         </div>
     </div>
 </div>
 </section>
+
 
 <!-- セクション*プライス -->
 <section id="price" class="fadein contents">
@@ -355,7 +308,7 @@
         <p class="caption">各種料金目安です。ご予算に応じたご提案も可能です。<br>
             詳細はお気軽にご相談ください。</p>
         <div class="container">
-            <div class="container__price">
+            <div class="container__price dl--common-list">
 
                 <div class="price__web_design">
                     <div class="price-title">Web Design</div>
@@ -400,6 +353,7 @@
 </div>
 </section>
 
+
 <!-- セクション*コンタクト -->
 <section id="contact" class="fadein contents">
 <div class="wrapper">
@@ -410,7 +364,7 @@
     <div class="section__body">
         <p class="caption">現在、Web制作・デザイン・イラスト制作のご相談を受け付けております。</p>
         <div class="contact--link">
-        <dl>
+        <dl class="dl--common-list">
             <dt>Mail</dt>
                 <dd class="link--foam"><a href="https://forms.gle/CAZhfzx7gRfdsjD36" target="_blank">お問い合わせはこちら</a></dd>
                 <dd>
@@ -428,6 +382,7 @@
 </section>
 
 </main>
+
 
 <!-- フッター*画面追従ボタン -->
 <footer>

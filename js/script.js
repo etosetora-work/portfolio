@@ -64,41 +64,121 @@ window.addEventListener('scroll', function() {
   });
 });
 
-// タブ切り替え
-const items = document.querySelectorAll('.web_design__item');
-const title = document.querySelector('.web_design__title');
-const prevBtn = document.querySelector('.prev');
-const nextBtn = document.querySelector('.next');
 
-let currentIndex = 0;
+// Webデザイン：ホバー・クリック・詳細表示
+  // サムネイルのボタンをすべて取得
+  const button = document.querySelectorAll(".web_design-thumbnail");
 
-function showItem(index) {
-  items[currentIndex].classList.remove('is-active');
-  currentIndex = index;
-  items[currentIndex].classList.add('is-active');
-  // タイトル変更
+  // サムネイルの親要素をすべて取得
+  const contents = document.querySelectorAll(".web_design__contents_list");
 
-  const newTitle = items[index].dataset.title;
-  title.textContent = newTitle;
-}
+  // 詳細情報をすべて取得
+  const details = document.querySelectorAll(".web_design__contents");
 
-showItem(currentIndex);
 
-nextBtn.addEventListener('click', () => {
-  let nextIndex = currentIndex + 1;
-  if (nextIndex >= items.length) {
-    nextIndex = 0;
+  // 【詳細エリアを表示する関数】
+  function showDetail(detail) {
+
+      detail.classList.remove("is-hidden");
+
+      // ブラウザに表示状態を反映させる
+      detail.offsetHeight;
+
+      // アニメーション開始
+      detail.classList.add("is-open");
   }
-  showItem(nextIndex);
-});
 
-prevBtn.addEventListener('click', () => {
-  let prevIndex = currentIndex - 1;
-  if (prevIndex < 0) {
-    prevIndex = items.length - 1;
+
+  // 【詳細エリアを非表示にする関数】
+  function hideDetail(detail) {
+
+      // すでに非表示なら何もしない
+      if (detail.classList.contains("is-hidden")) {
+          return;
+      }
+
+      detail.classList.remove("is-open");
+
+      // アニメーション終了後にdisplay:noneを適用
+      function finishAnimation(event) {
+
+          // opacityのアニメーション終了時だけ処理
+          if (event.propertyName === "opacity") {
+
+              detail.removeEventListener("transitionend", finishAnimation);
+
+              if (!detail.classList.contains("is-open")) {
+                  detail.classList.add("is-hidden");
+              }
+          }
+      }
+
+      detail.addEventListener("transitionend", finishAnimation);
   }
-  showItem(prevIndex);
-});
+
+
+    // 【サムネイルクリック時の処理】
+    button.forEach(function(item) {
+
+        item.addEventListener("click", function() {
+
+            // クリックしたボタンのdata-targetを取得
+            const target = item.getAttribute("data-target");
+
+            // 対応する詳細情報を取得
+            const targetDetail = document.querySelector("#" + target);
+
+            // すべての親要素からis-activeを削除
+            contents.forEach(function(content) {
+                content.classList.remove("is-active");
+            });
+
+            // クリックしたボタンの親要素にis-activeを追加
+            item.parentElement.classList.add("is-active");
+
+            // 対象以外の詳細情報を非表示にする
+            details.forEach(function(detail) {
+                if (detail !== targetDetail) {
+                    hideDetail(detail);
+                }
+            });
+
+            // 対応する詳細情報を表示
+            showDetail(targetDetail);
+
+        });
+    });
+
+
+    // 【詳細情報の外側クリックで閉じる処理】
+    document.addEventListener("click", function(event) {
+
+        // クリックした場所が詳細情報の中か判定
+        const isInsideDetail = Array.from(details).some(function(detail) {
+            return detail.contains(event.target);
+        });
+
+        // クリックした場所がサムネイルの中か判定
+        const isInsideButton = Array.from(button).some(function(item) {
+            return item.contains(event.target);
+        });
+
+        // サムネイルでも詳細情報でもない場所をクリックした場合
+        if (!isInsideButton && !isInsideDetail) {
+
+            // すべての詳細情報を非表示にする
+            details.forEach(function(detail) {
+                hideDetail(detail);
+            });
+
+            // すべての親要素からis-activeを削除
+            contents.forEach(function(content) {
+                content.classList.remove("is-active");
+            });
+
+        }
+    });
+
 
 // ページトップへ
 $(function() {
