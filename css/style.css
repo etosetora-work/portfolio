@@ -828,7 +828,7 @@ h1 img {
   }
 
 .cut-in {
-  margin-left: auto;
+  margin: 20px 0 20px auto;
   overflow: hidden;
   }
 
