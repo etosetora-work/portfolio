@@ -165,6 +165,10 @@ a:hover {
   margin: 5px 0;
   }
 
+.menu ul li a:hover {
+  color: var(--color-font);
+  }
+
 .menu ul li:active {
   opacity: 0.7;
   }
@@ -223,7 +227,7 @@ a:hover {
     white-space: nowrap;
     }
 
-  .nav-list ul li:hover {
+  .nav-list ul li a:hover {
     color: var(--color-font);
     }
   }
